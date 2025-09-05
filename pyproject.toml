@@ -1,38 +1,36 @@
 [project]
 name = "your_project_name"
 version = "0.1.0"
-description = "Wholesale Management Solution"
+description = "Wholesale Management"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = [
-    "pytest>=7.0.0", 
-    "pytest-qt>=4.0.0",
-    "pytest-cov>=4.0.0"
-]
+dependencies = []
 
 [project.optional-dependencies]
 dev = [
     "ruff>=0.12.12"
 ]
 
-[tool.pytest.ini_options]
-testpaths = ["test"]
-python_files = ["test_*.py", "*_test.py"]
-python_classes = ["Test*"]
-python_functions = ["test_*"]
-addopts = "-v --tb=short --cov=viewmodel --cov=view --cov-report=term-missing"
+# [tool.pytest.ini_options]
+# testpaths = ["test"]
+# python_files = ["test_*.py", "*_test.py"]
+# python_classes = ["Test*"]
+# python_functions = ["test_*"]
+# addopts = "-v --tb=short --cov=viewmodel --cov=view --cov-report=term-missing"
 
 authors = [
-    {name = "sadbinsiddique", email = "sadbinsiddique@gmail.com"}
+    {name = "sadbinsiddique", url = "https://github.com/sadbinsiddique"}
 ]
 
-company = "Vital Glow lifestyle Ltd."
-company_website = "https://www.vitalglowlifestyle.com"
+company = "your_company_name"
+company_website = "https://www.your_company_name.com"
 
 # Ruff configuration: formatter + linter + import sorting
 [tool.ruff]
 target-version = "py311"
 line-length = 100
+
+
 # Disable Ruff across the project by excluding all files.
 force-exclude = true
 extend-exclude = [
@@ -48,8 +46,6 @@ indent-style = "space"
 skip-magic-trailing-comma = false
 line-ending = "auto"
 
-
-# uv settings to resolve wheels compatible with Windows
 [tool.uv]
 required-environments = [
     "sys_platform == 'win32' and platform_machine == 'AMD64'"
