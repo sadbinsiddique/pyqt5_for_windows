@@ -1,5 +1,5 @@
 [project]
-name = "vital-glow"
+name = "your_project_name"
 version = "0.1.0"
 description = "Wholesale Management Solution"
 readme = "README.md"
@@ -10,7 +10,6 @@ dependencies = [
     "pytest-cov>=4.0.0"
 ]
 
-# Optional dev dependencies (install with: uv add --dev ruff OR pip install -e .[dev])
 [project.optional-dependencies]
 dev = [
     "ruff>=0.12.12"
