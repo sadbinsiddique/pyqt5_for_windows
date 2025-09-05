@@ -19,7 +19,7 @@ dev = [
 # addopts = "-v --tb=short --cov=viewmodel --cov=view --cov-report=term-missing"
 
 authors = [
-    {name = "sadbinsiddique", url = "https://github.com/sadbinsiddique"}
+    {name = "sadbinsiddique", email = "sadbinsiddique@gmail.com"}
 ]
 
 company = "your_company_name"
