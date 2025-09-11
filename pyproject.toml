@@ -18,12 +18,6 @@ dev = [
 # python_functions = ["test_*"]
 # addopts = "-v --tb=short --cov=viewmodel --cov=view --cov-report=term-missing"
 
-authors = [
-    {name = "sadbinsiddique", email = "sadbinsiddique@gmail.com"}
-]
-
-company = "your_company_name"
-company_website = "https://www.your_company_name.com"
 
 # Ruff configuration: formatter + linter + import sorting
 [tool.ruff]
