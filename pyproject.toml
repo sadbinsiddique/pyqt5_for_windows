@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "Wholesale Management"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pyqt5>=5.15.9",
+    "pyqt5-tools>=5.15.9.3.3",
+]
 
 [project.optional-dependencies]
 dev = [

@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>961</width>
-    <height>611</height>
+    <width>1012</width>
+    <height>767</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -29,244 +29,11 @@
    <property name="spacing">
     <number>0</number>
    </property>
-   <item row="1" column="1">
-    <widget class="QWidget" name="widget_2" native="true">
-     <property name="maximumSize">
-      <size>
-       <width>140</width>
-       <height>16777215</height>
-      </size>
-     </property>
-     <layout class="QVBoxLayout" name="verticalLayout_2">
-      <item>
-       <widget class="QPushButton" name="pushButton_9">
-        <property name="text">
-         <string>PushButton</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QLabel" name="label_3">
-        <property name="text">
-         <string>MAIN</string>
-        </property>
-        <property name="buddy">
-         <cstring>pushButton_5</cstring>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_5">
-        <property name="text">
-         <string>Dashboard</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_2">
-        <property name="text">
-         <string>Customer</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_3">
-        <property name="text">
-         <string>Order</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_4">
-        <property name="text">
-         <string>Discounts</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QLabel" name="label_4">
-        <property name="text">
-         <string>PAYMENT</string>
-        </property>
-        <property name="buddy">
-         <cstring>pushButton_6</cstring>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_6">
-        <property name="text">
-         <string>History</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_7">
-        <property name="text">
-         <string>Due Payment</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QLabel" name="label_5">
-        <property name="text">
-         <string>SYSTEM</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_8">
-        <property name="text">
-         <string>Settings</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <spacer name="verticalSpacer_2">
-        <property name="orientation">
-         <enum>Qt::Vertical</enum>
-        </property>
-        <property name="sizeHint" stdset="0">
-         <size>
-          <width>20</width>
-          <height>40</height>
-         </size>
-        </property>
-       </spacer>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_10">
-        <property name="text">
-         <string>Logout</string>
-        </property>
-       </widget>
-      </item>
-     </layout>
-    </widget>
-   </item>
-   <item row="1" column="2">
-    <widget class="QStackedWidget" name="stackedWidget">
-     <property name="currentIndex">
-      <number>0</number>
-     </property>
-     <widget class="QWidget" name="page"/>
-     <widget class="QWidget" name="page_2"/>
-    </widget>
-   </item>
-   <item row="1" column="0">
-    <widget class="QWidget" name="widget" native="true">
-     <property name="maximumSize">
-      <size>
-       <width>70</width>
-       <height>16777215</height>
-      </size>
-     </property>
-     <layout class="QVBoxLayout" name="verticalLayout">
-      <item>
-       <widget class="QPushButton" name="pushButton_19">
-        <property name="text">
-         <string>PushButton</string>
-        </property>
-        <property name="checkable">
-         <bool>true</bool>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QLabel" name="label_6">
-        <property name="text">
-         <string>MAIN</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_13">
-        <property name="text">
-         <string>Dashboard</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_14">
-        <property name="text">
-         <string>Customer</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_11">
-        <property name="text">
-         <string>Order</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_17">
-        <property name="text">
-         <string>Discounts</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QLabel" name="label_8">
-        <property name="text">
-         <string>PAYMENT</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_16">
-        <property name="text">
-         <string>History</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_15">
-        <property name="text">
-         <string>Due Payment</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QLabel" name="label_7">
-        <property name="text">
-         <string>SYSTEM</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_12">
-        <property name="text">
-         <string>Settings</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <spacer name="verticalSpacer">
-        <property name="orientation">
-         <enum>Qt::Vertical</enum>
-        </property>
-        <property name="sizeHint" stdset="0">
-         <size>
-          <width>20</width>
-          <height>40</height>
-         </size>
-        </property>
-       </spacer>
-      </item>
-      <item>
-       <widget class="QPushButton" name="pushButton_18">
-        <property name="text">
-         <string>Logout</string>
-        </property>
-       </widget>
-      </item>
-     </layout>
-    </widget>
-   </item>
    <item row="0" column="0" colspan="3">
     <widget class="QWidget" name="widget_3" native="true">
+     <property name="styleSheet">
+      <string notr="true">background-color: rgb(33, 33, 33);</string>
+     </property>
      <layout class="QHBoxLayout" name="horizontalLayout_4">
       <item>
        <widget class="QWidget" name="widget_4" native="true">
@@ -312,14 +79,17 @@
              <property name="font">
               <font>
                <family>Segoe UI</family>
-               <pointsize>20</pointsize>
+               <pointsize>28</pointsize>
                <weight>75</weight>
                <italic>false</italic>
                <bold>true</bold>
               </font>
              </property>
+             <property name="styleSheet">
+              <string notr="true">color: rgb(255, 255, 255);</string>
+             </property>
              <property name="text">
-              <string>APP_NAME</string>
+              <string>VITAL GLOW</string>
              </property>
              <property name="alignment">
               <set>Qt::AlignCenter</set>
@@ -350,12 +120,77 @@
       <item>
        <layout class="QHBoxLayout" name="horizontalLayout_3">
         <item>
-         <widget class="QLineEdit" name="lineEdit"/>
+         <widget class="QLineEdit" name="lineEdit">
+          <property name="minimumSize">
+           <size>
+            <width>250</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <family>Segoe UI</family>
+            <pointsize>14</pointsize>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QLineEdit{
+	border: 1px solid rgb(68, 68, 68);
+	border-radius: 10px;
+	padding: 0px 5px 0px 5px;
+	background-color:  rgba(170, 170, 170, 0.062);
+	color: rgb(255, 255, 255);
+}
+
+QLineEdit:hover{
+	border: 1px solid rgb(170, 255, 127);
+}
+
+QLineEdit:focus{
+	border: 1px solid rgb(170, 255, 127);
+}
+
+
+</string>
+          </property>
+          <property name="placeholderText">
+           <string>Search</string>
+          </property>
+         </widget>
         </item>
         <item>
          <widget class="QPushButton" name="pushButton_20">
+          <property name="font">
+           <font>
+            <family>Segoe UI</family>
+            <pointsize>11</pointsize>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QPushButton{
+	image:url(:/white/white/zoom.svg);
+	border: none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image: url(:/green/green/zoom.svg);
+	
+	background-color: rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/zoom.svg);
+}
+
+
+</string>
+          </property>
           <property name="text">
-           <string>PushButton</string>
+           <string/>
           </property>
          </widget>
         </item>
@@ -375,9 +210,1079 @@
        </spacer>
       </item>
       <item>
-       <widget class="QLabel" name="label_9">
+       <layout class="QGridLayout" name="gridLayout_2">
+        <item row="0" column="1" rowspan="2">
+         <widget class="QLabel" name="label_9">
+          <property name="minimumSize">
+           <size>
+            <width>60</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">image: url(:/logo/avatar.svg);</string>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+          <property name="margin">
+           <number>26</number>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="0">
+         <widget class="QLabel" name="label_12">
+          <property name="font">
+           <font>
+            <family>Segoe UI</family>
+            <pointsize>16</pointsize>
+            <weight>50</weight>
+            <italic>true</italic>
+            <bold>false</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: rgb(76, 76, 76);</string>
+          </property>
+          <property name="text">
+           <string>Admin</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="0">
+         <widget class="QLabel" name="label_11">
+          <property name="font">
+           <font>
+            <family>Segoe UI</family>
+            <pointsize>16</pointsize>
+            <weight>75</weight>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: rgb(238, 238, 238);</string>
+          </property>
+          <property name="text">
+           <string>Sad Bin Siddique</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item row="1" column="2">
+    <widget class="QStackedWidget" name="stackedWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="page">
+      <property name="styleSheet">
+       <string notr="true">QWidget#page{
+	background-color: rgb(255, 255, 240);
+}</string>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_3">
+       <item row="0" column="0">
+        <widget class="QWidget" name="widget_5" native="true">
+         <property name="styleSheet">
+          <string notr="true">QWidget{
+	background-color:rgb(255, 255, 255)
+}</string>
+         </property>
+         <widget class="QWidget" name="verticalLayoutWidget">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>160</y>
+            <width>771</width>
+            <height>545</height>
+           </rect>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_3">
+           <item>
+            <widget class="QTableWidget" name="tableWidget"/>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="widget_6" native="true">
+          <property name="geometry">
+           <rect>
+            <x>9</x>
+            <y>10</y>
+            <width>771</width>
+            <height>141</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true"/>
+          </property>
+          <widget class="QWidget" name="widget_7" native="true">
+           <property name="geometry">
+            <rect>
+             <x>9</x>
+             <y>9</y>
+             <width>141</width>
+             <height>121</height>
+            </rect>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QWidget{
+	background-color: rgb(255, 85, 127);
+	border-radius: 40px;
+}</string>
+           </property>
+          </widget>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="page_2"/>
+     <widget class="QWidget" name="page_3"/>
+     <widget class="QWidget" name="page_4"/>
+     <widget class="QWidget" name="page_5"/>
+     <widget class="QWidget" name="page_6"/>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QWidget" name="widget" native="true">
+     <property name="minimumSize">
+      <size>
+       <width>150</width>
+       <height>0</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>150</width>
+       <height>16777215</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: rgb(33, 33, 33);</string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+       <widget class="QPushButton" name="pushButton_19">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image: url(:/white/white/table-column.svg);
+	border: none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image: url(:/green/green/table-column.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/table-column.svg);
+}
+
+
+</string>
+        </property>
         <property name="text">
-         <string>TextLabel</string>
+         <string/>
+        </property>
+        <property name="checkable">
+         <bool>false</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="label_6">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(238, 238, 238);</string>
+        </property>
+        <property name="text">
+         <string>MAIN</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+        </property>
+        <property name="buddy">
+         <cstring>_btn_dashboard</cstring>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="Line" name="line_12">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="_btn_dashboard">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image:url(:/white/white/layout-dashboard.svg);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image:url(:/green/green/layout-dashboard.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image:url(:/black/black/layout-dashboard.svg);
+}
+
+QPushButton:checked{
+	image:url(:/black/black/layout-dashboard.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+
+
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="_btn_customer">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image: url(:/white/white/users.svg);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image:url(:/green/green/users.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/users.svg);
+}
+QPushButton:checked{
+	image: url(:/black/black/users.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="_btn_order">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image: url(:/white/white/shopping-bag.svg);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image:url(:/green/green/shopping-bag.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/shopping-bag.svg);
+}
+QPushButton:checked{
+	image: url(:/black/black/shopping-bag.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="_btn_invoice">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image: url(:/white/white/file-invoice.svg);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image:url(:/green/green/file-invoice.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/file-invoice.svg);
+}
+QPushButton:checked{
+	image: url(:/black/black/file-invoice.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="label_8">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(238, 238, 238);</string>
+        </property>
+        <property name="text">
+         <string>PAYMENT</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+        </property>
+        <property name="buddy">
+         <cstring>_btn_due_payment</cstring>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="Line" name="line_9">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="_btn_due_payment">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image: url(:/white/white/currency-taka.svg);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image:url(:/green/green/currency-taka.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/currency-taka.svg);
+}
+QPushButton:checked{
+	image: url(:/black/black/currency-taka.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="label_7">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(238, 238, 238);</string>
+        </property>
+        <property name="text">
+         <string>SYSTEM</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+        </property>
+        <property name="buddy">
+         <cstring>_btn_setting</cstring>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="Line" name="line_7">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="_btn_setting">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image: url(:/white/white/settings.svg);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image:url(:/green/green/settings.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/settings.svg);
+}
+
+QPushButton:checked{
+	image: url(:/black/black/settings.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="verticalSpacer">
+        <property name="orientation">
+         <enum>Qt::Vertical</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>40</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="_btn_logout">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image:url(:/white/white/logout.svg);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image:url(:/green/green/logout.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/logout.svg);
+}
+
+
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QWidget" name="widget_2" native="true">
+     <property name="minimumSize">
+      <size>
+       <width>150</width>
+       <height>0</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>150</width>
+       <height>16777215</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: rgb(33, 33, 33);</string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_2">
+      <item>
+       <widget class="QPushButton" name="pushButton_9">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	image:url(:/white/white/table-dashed.svg);
+	border:none;
+	padding: 5px 8px 5px 8px;
+		background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	image: url(:/green/green/table-dashed.svg);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	image: url(:/black/black/table-dashed.svg);
+}
+
+
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="checkable">
+         <bool>false</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="label_3">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(238, 238, 238);</string>
+        </property>
+        <property name="text">
+         <string>MAIN</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+        </property>
+        <property name="buddy">
+         <cstring>btn_dashboard</cstring>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="Line" name="line_14">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_dashboard">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	color:rgb(255, 255, 255);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	color: rgb(0, 170, 0);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	color: rgb(33, 33, 33);
+}
+QPushButton:checked{
+	background-color:rgb(170, 255, 127);
+	color: rgb(33, 33, 33);
+}
+
+
+</string>
+        </property>
+        <property name="text">
+         <string>Dashboard</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+        <property name="checked">
+         <bool>false</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_customer">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	color:rgb(255, 255, 255);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	color: rgb(0, 170, 0);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	color: rgb(33, 33, 33);
+}
+QPushButton:checked{
+	background-color:rgb(170, 255, 127);
+	color: rgb(33, 33, 33);
+}
+
+</string>
+        </property>
+        <property name="text">
+         <string>Customer</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_order">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	color:rgb(255, 255, 255);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	color: rgb(0, 170, 0);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	color: rgb(33, 33, 33);
+}
+QPushButton:checked{
+	background-color:rgb(170, 255, 127);
+	color: rgb(33, 33, 33);
+}
+
+</string>
+        </property>
+        <property name="text">
+         <string>Order</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_invoice">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	color:rgb(255, 255, 255);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	color: rgb(0, 170, 0);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	color: rgb(33, 33, 33);
+}
+QPushButton:checked{
+	background-color:rgb(170, 255, 127);
+	color: rgb(33, 33, 33);
+}
+
+</string>
+        </property>
+        <property name="text">
+         <string>Invoice</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="label_4">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(238, 238, 238);</string>
+        </property>
+        <property name="text">
+         <string>PAYMENT</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+        </property>
+        <property name="buddy">
+         <cstring>btn_due_payment</cstring>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="Line" name="line_10">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_due_payment">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	color:rgb(255, 255, 255);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	color: rgb(0, 170, 0);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	color: rgb(33, 33, 33);
+}
+QPushButton:checked{
+	background-color:rgb(170, 255, 127);
+	color: rgb(33, 33, 33);
+}
+
+</string>
+        </property>
+        <property name="text">
+         <string>Due Payment</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="label_5">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(238, 238, 238);</string>
+        </property>
+        <property name="text">
+         <string>SYSTEM</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+        </property>
+        <property name="buddy">
+         <cstring>btn_setting</cstring>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="Line" name="line_8">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_setting">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	color:rgb(255, 255, 255);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	color: rgb(0, 170, 0);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	color: rgb(33, 33, 33);
+}
+QPushButton:checked{
+	background-color:rgb(170, 255, 127);
+	color: rgb(33, 33, 33);
+}
+
+</string>
+        </property>
+        <property name="text">
+         <string>Settings</string>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="verticalSpacer_2">
+        <property name="orientation">
+         <enum>Qt::Vertical</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>40</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_logout">
+        <property name="font">
+         <font>
+          <family>Segoe UI</family>
+          <pointsize>14</pointsize>
+          <weight>50</weight>
+          <bold>false</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+	color:rgb(255, 255, 255);
+	border:none;
+	padding: 5px 8px 5px 8px;
+	background-color: rgba(170, 170, 170, 0.062);
+	text-align: left; 
+	border-radius: 10px;
+}
+
+QPushButton:hover{
+	color: rgb(0, 170, 0);
+	background-color:rgb(170, 255, 127);
+}
+
+QPushButton:pressed{
+	color: rgb(33, 33, 33);
+}
+QPushButton:checked{
+	background-color:rgb(170, 255, 127);
+	color: rgb(33, 33, 33);
+}
+
+</string>
+        </property>
+        <property name="text">
+         <string>Logout</string>
         </property>
        </widget>
       </item>
@@ -387,71 +1292,262 @@
   </layout>
  </widget>
  <resources>
-  <include location="qrc/main.qrc"/>
-  <include location="../qrc/main.qrc"/>
+  <include location="../public/resource.qrc"/>
  </resources>
  <connections>
   <connection>
-   <sender>pushButton_9</sender>
-   <signal>toggled(bool)</signal>
-   <receiver>widget</receiver>
-   <slot>setHidden(bool)</slot>
-   <hints>
-    <hint type="sourcelabel">
-     <x>101</x>
-     <y>108</y>
-    </hint>
-    <hint type="destinationlabel">
-     <x>45</x>
-     <y>456</y>
-    </hint>
-   </hints>
-  </connection>
-  <connection>
-   <sender>pushButton_9</sender>
-   <signal>toggled(bool)</signal>
-   <receiver>widget</receiver>
+   <sender>pushButton_19</sender>
+   <signal>pressed()</signal>
+   <receiver>widget_2</receiver>
    <slot>show()</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>122</x>
-     <y>103</y>
+     <x>47</x>
+     <y>757</y>
     </hint>
     <hint type="destinationlabel">
-     <x>59</x>
-     <y>506</y>
+     <x>273</x>
+     <y>653</y>
     </hint>
    </hints>
   </connection>
   <connection>
    <sender>pushButton_19</sender>
-   <signal>toggled(bool)</signal>
-   <receiver>widget_2</receiver>
-   <slot>setHidden(bool)</slot>
+   <signal>pressed()</signal>
+   <receiver>widget</receiver>
+   <slot>hide()</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>43</x>
-     <y>113</y>
+     <x>35</x>
+     <y>757</y>
     </hint>
     <hint type="destinationlabel">
-     <x>132</x>
-     <y>542</y>
+     <x>37</x>
+     <y>497</y>
     </hint>
    </hints>
   </connection>
   <connection>
-   <sender>pushButton_19</sender>
-   <signal>toggled(bool)</signal>
+   <sender>pushButton_9</sender>
+   <signal>pressed()</signal>
    <receiver>widget_2</receiver>
+   <slot>hide()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>278</x>
+     <y>757</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>259</x>
+     <y>558</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pushButton_9</sender>
+   <signal>pressed()</signal>
+   <receiver>widget</receiver>
    <slot>show()</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>25</x>
-     <y>108</y>
+     <x>290</x>
+     <y>757</y>
     </hint>
     <hint type="destinationlabel">
-     <x>80</x>
-     <y>555</y>
+     <x>61</x>
+     <y>519</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>_btn_dashboard</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_dashboard</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>109</x>
+     <y>159</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>191</x>
+     <y>168</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_dashboard</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>_btn_dashboard</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>164</x>
+     <y>140</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>124</x>
+     <y>139</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>_btn_customer</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_customer</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>130</x>
+     <y>179</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>198</x>
+     <y>179</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>_btn_order</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_order</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>121</x>
+     <y>227</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>187</x>
+     <y>221</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_customer</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>_btn_customer</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>173</x>
+     <y>201</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>123</x>
+     <y>210</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_order</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>_btn_order</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>184</x>
+     <y>248</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>130</x>
+     <y>252</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>_btn_invoice</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_invoice</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>131</x>
+     <y>264</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>200</x>
+     <y>261</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_invoice</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>_btn_invoice</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>204</x>
+     <y>288</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>119</x>
+     <y>291</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>_btn_due_payment</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_due_payment</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>111</x>
+     <y>347</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>190</x>
+     <y>345</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_due_payment</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>_btn_due_payment</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>182</x>
+     <y>360</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>104</x>
+     <y>374</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>btn_setting</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>_btn_setting</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>181</x>
+     <y>431</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>94</x>
+     <y>424</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>_btn_setting</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>btn_setting</receiver>
+   <slot>setChecked(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>116</x>
+     <y>438</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>220</x>
+     <y>454</y>
     </hint>
    </hints>
   </connection>
