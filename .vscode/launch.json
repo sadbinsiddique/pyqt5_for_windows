@@ -9,7 +9,7 @@
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "python": "${workspaceFolder}/.venv/Scripts/python.exe",
-            "preLaunchTask": "Ruff: Format + Fix",
+        //    "preLaunchTask": "Ruff: Format + Fix",
             "env": {
                 "PYTHONPATH": "${workspaceFolder}",
                 "VIRTUAL_ENV": "${workspaceFolder}/.venv"
